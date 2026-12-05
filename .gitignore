@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Exclude >100MB raw video files from GitHub push
+public/media/videos/06-02-2026 DZONE DAY 2.mp4
+public/media/videos/23-12-25 Christmas Message  By Rev.Frs..mp4
